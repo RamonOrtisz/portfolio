@@ -25,6 +25,11 @@ body{
 
 }
 
+.stacks{
+    color: #ff8c00;
+    font-style: italic;
+}
+
 .header{
     position: fixed;
     width: 100%;
